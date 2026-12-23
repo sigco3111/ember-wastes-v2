@@ -1,0 +1,19 @@
+Ember Wastes 2
+Original project: aoancea, https://github.com/aoancea/ember-wastes-v2
+Original code license: Apache License 2.0 (see LICENSE).
+
+Korean localization (2026-12-23)
+The Korean edition modifies the following upstream files:
+- README.md: rewritten in Korean; original retained as README.en.md.
+- data/abilities.json, data/classes.json, data/enemies.json, data/items.json,
+  data/npcs.json, data/quests.json, data/zones.json: translated display content;
+  upstream IDs and gameplay rules retained.
+- index.html, src/main.ts, src/ui/ui.ts, src/ui/style.css:
+  Korean interface and font, mobile layout, and Korean name input.
+- src/game/allies.ts, data.ts, enemy.ts, game.ts, player.ts:
+  localized messages and touch controls.
+- src/engine/materials.ts and src/engine/post.ts:
+  reduce memory use and rendering cost on the low graphics setting.
+
+Poly Haven scan assets are distributed under CC0. Noto Sans KR is distributed
+under the SIL Open Font License; see src/ui/OFL-Noto-Sans-KR.txt.

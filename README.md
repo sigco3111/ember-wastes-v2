@@ -1,225 +1,72 @@
-# Ember Wastes 2
+# 잿불 황무지 2 (Ember Wastes 2)
 
-A single-player 3D fantasy action RPG that runs in your browser, written in TypeScript with [Three.js](https://threejs.org).
-You play one fully explorable starting zone, the **Ember Wastes**: a red-rock desert on the east coast of a continent,
-home to the orc clans and a sea-faring troll tribe.
+붉은 바위 협곡에서 출발해 바닷가와 지하 광산을 탐험하는 싱글플레이 3D 액션 RPG입니다. 오크 또는 트롤로 캐릭터를 만들고, 전사·사냥꾼·주술사 중 하나를 골라 부족의 이야기를 따라갑니다. 원작의 지역과 전투 규칙은 유지한 비공식 한국어판입니다.
 
-This is the upgrade to **[Ember Wastes](https://github.com/aoancea/ember-wastes)**, the original Python/Ursina game. The world,
-quests, items, classes and combat rules are the same. The engine, art, effects and interface were rebuilt from scratch.
+- [원작 저장소](https://github.com/aoancea/ember-wastes-v2) · [영문 README](README.en.md)
+- [한국어판 실행](https://sigco3111.github.io/ember-wastes-v2/)
+- 원작의 [3분 플레이 영상](https://github.com/aoancea/ember-wastes-v2/raw/main/docs/gameplay.mp4), 영어 화면
 
-⏱ **The whole game was built in about 46 minutes** with [Claude Code](https://claude.com/claude-code) (Claude Opus 5.6).
+## 한국어판 실행 화면
 
-![Ember Wastes 2 gameplay](docs/gameplay.gif)
+| PC · 캐릭터 만들기 | 390px 터치 화면 · 첫 퀘스트 |
+| --- | --- |
+| ![한글 이름 입력과 오크·트롤 직업 선택](docs/screenshots/ko-character.jpg) | ![족장에게 받은 골짜기의 통과 의례와 수락 버튼](docs/screenshots/ko-quest-touch.jpg) |
 
-▶ **[Watch the full 3-minute gameplay video with sound](https://github.com/aoancea/ember-wastes-v2/raw/main/docs/gameplay.mp4)**
+## 처음 시작하기
 
-| | |
-|---|---|
-| ![Redtusk Post in the morning](docs/screenshots/redtusk.jpg) | ![Scorchspine Ridge](docs/screenshots/scorchspine.jpg) |
-| ![Character creation](docs/screenshots/character_creation.jpg) | ![Quest dialogue](docs/screenshots/quest_dialogue.jpg) |
-| ![Brineclaw Shore at dusk](docs/screenshots/coast_dusk.jpg) | ![Ashfang Hollow at night](docs/screenshots/ashfang_night.jpg) |
-| ![Grakk the Tunnelmaw](docs/screenshots/grakk_boss.jpg) | ![World map](docs/screenshots/world_map.jpg) |
+1. **새 게임**에서 종족과 직업, 모습과 이름을 고르고 **시작**을 누릅니다.
+2. **오크**는 잿빛송곳니 골짜기의 **족장 고르바시**, **트롤**은 소금뿌리 제도의 **장로 와주코**에게 말을 겁니다. 퀘스트를 주는 인물 머리 위에는 금색 `!`가 표시됩니다.
+3. 초기 퀘스트가 끝나면 **붉은엄니 초소**로 향합니다. 초소의 교관이 기술을 가르치고, 상인은 장비와 물약을 팝니다.
+4. 이야기의 후반부에는 동굴송곳니 광산의 그라크와 철아귀 관문의 군주에게 도전합니다. 바닥이 빛나는 곳은 보스 공격이 닿을 자리이므로 피하세요.
 
-## What changed from the original
+### 직업
 
-| | [Ember Wastes](https://github.com/aoancea/ember-wastes) | Ember Wastes 2 |
-|---|---|---|
-| Built with | Python, Ursina | TypeScript, Three.js, Vite |
-| Runs in | a Windows window | the browser |
-| Ground, rocks, plants | flat-shaded, generated | photo-scanned textures and models |
-| Characters | blocky rigs | smooth sculpted bodies with full animation and visible gear |
-| Light | basic shading and fog | sun shadows, ambient occlusion, light shafts, bloom, lit campfires |
-| Hollowfang Mine | tile corridors | one continuous cave with crystals, torches and a boss arena |
-| Interface | simple panels | new HUD, 3D-rendered item icons and portraits, relief map |
-| Quests, items, classes, balance data | `data/*.json` | the same files |
+| 직업 | 특징 |
+| --- | --- |
+| 전사 | 근거리에서 맞붙으며 분노를 모아 기술을 사용합니다. |
+| 사냥꾼 | 활로 거리를 두고 공격하며 영혼 하이에나를 부를 수 있습니다. |
+| 주술사 | 마나로 공격과 회복 주문을 사용하고 잿불 토템을 세웁니다. |
 
-## Download and play (Windows)
+## 조작법
 
-1. Install [Node.js](https://nodejs.org) (version 22.18 or newer), if you don't have it.
-2. On this page choose **Code → Download ZIP**, then right-click the zip and choose **Extract All**.
-3. Open the extracted folder and double-click **`Play.bat`**.
+| 동작 | PC | 터치 화면 |
+| --- | --- | --- |
+| 이동 / 점프 | `WASD` 또는 방향키 / `Space` | 왼쪽 화살표 / **점프** |
+| 둘러보기 / 확대 | 화면 드래그 / 마우스 휠 | 화면 드래그로 둘러보기 |
+| 대상 지정 | 클릭 또는 `Tab`으로 다음 적 | 인물이나 적을 탭 |
+| 대화, 줍기, 전리품 | `F` | **상호작용** |
+| 자동 공격 / 기술 | `R` 또는 적 우클릭 / `1`~`5` | 화면 하단 공격 및 기술 아이콘 |
+| 물약 / 음식 | `6` / `7` | 하단의 물약 / 음식 아이콘 |
+| 캐릭터·가방·퀘스트·지도 | `C`, `B`, `L`, `M` | 하단 메뉴 아이콘 |
+| 일시정지 / 빠른 저장 | `Esc` / `F5` | 메뉴 아이콘 / 메뉴의 **저장** |
 
-The first start downloads the libraries and builds the game, which can take a minute or more. After that it opens straight away at
-`http://localhost:5180`. Keep the black window open while you play and close it to stop.
+진행 상황은 현재 브라우저에 저장됩니다. 메인 메뉴의 **계속하기**는 최근 저장을 불러옵니다. 다른 브라우저나 기기로 자동 동기화되지 않으며, 사이트 데이터를 지우면 저장도 삭제됩니다.
 
-## Features
+## 실행 환경 및 빌드
 
-- **An open zone of about 640 x 770 units** with seven regions: Ashfang Hollow (orc start), Saltroot Isles (troll start),
-  Redtusk Post (hub town), Scorchspine Ridge, Brineclaw Shore, the Hollowfang Mine dungeon and the Ironmaw Gate.
-- **A detailed landscape**: canyons, mesas, dry riverbeds, moving grass, quiver trees, beaches and islands, an animated sea,
-  and a full day/night cycle with stars and moon.
-- **Races and classes**: Orc or Troll, then Warrior (rage), Hunter (mana, ranged, pet) or Shaman (mana, spells, totem).
-  Each class has 5 abilities with cooldowns, unlocked at levels 1/2/4/6/8 and upgradable in ranks at the trainer.
-- **Levels 1-10**: stat growth per class, level-up effect and fanfare, XP from kills and quests.
-- **Combat**: tab and click targeting, auto-attack, aggro radius, leashing, respawns, floating numbers, telegraphed boss
-  attacks, 13 enemy types and 2 multi-phase bosses (Grakk the Tunnelmaw and the Warlord).
-- **21 quests** (17 per character): kill, collect, deliver, explore and escort, with a story that ends at the Ironmaw Gate.
-- **Loot and gear**: common/uncommon/rare items, 5 equipment slots that change your character's appearance, bags,
-  vendors and gold.
-- **UI**: unit frames, target frame, hotbar, XP bar, cast bar, nameplates, quest tracker, quest log, bags, character
-  sheet, circular minimap and world map, main menu, character creation with a 3D preview, pause menu, settings, and save/load.
+- 데스크톱은 WebGL 2와 하드웨어 가속이 켜진 최신 브라우저를 권장합니다. 그래픽이 버겁다면 **설정 → 그래픽 품질 → 낮음**을 선택하거나 주소에 `?q=low`를 붙이세요. 터치 화면의 기본값은 낮음입니다.
+- 낮음 설정은 텍스처 해상도와 풀 밀도를 줄이며 그림자와 후처리를 끕니다. 지도, 전투, 퀘스트 규칙은 같은 코드로 동작합니다.
+- 로컬 빌드는 Node.js **22.18 이상**이 필요합니다. Windows에서는 `Play.bat`으로도 실행할 수 있습니다.
 
-![Character sheet and bags](docs/screenshots/gear_and_bags.jpg)
-
-## Requirements
-
-- [Node.js](https://nodejs.org) **22.18 or newer** (developed with 26)
-- A current browser with WebGL 2 and hardware acceleration (tested in Chrome on Windows 11)
-- A dedicated graphics card is recommended. There are four quality levels for slower machines.
-
-## Setup
-
-```bat
-git clone https://github.com/aoancea/ember-wastes-v2.git
-cd ember-wastes-v2
-npm install --legacy-peer-deps
+```sh
+npm ci --ignore-scripts --legacy-peer-deps
+npm run typecheck
+npm run dev
 ```
 
-## Run
+배포용으로는 `npm run build`로 `dist/`를 만든 뒤 `npm run preview`에서 확인할 수 있습니다. 프로젝트를 GitHub Pages 하위 경로에 둘 수 있도록 Vite의 상대 경로 설정을 사용합니다.
 
-| Command | What it does |
-|---|---|
-| `Play.bat` | build once if needed, start the game and open the browser |
-| `Play.bat --no-open` | the same, without opening the browser |
-| `npm run dev` | development server with live reload at `http://localhost:5173` |
-| `npm run build`, then `node serve.mjs` | build and play the optimized version at `http://localhost:5180` (works on any system) |
-| `npm run typecheck` | check the types |
+| 경로 | 내용 |
+| --- | --- |
+| `data/` | 21개 퀘스트, 지역, 아이템, 기술, 직업, 적, NPC 데이터 |
+| `src/game/` | 캐릭터·전투·대화·퀘스트·저장·조작 |
+| `src/engine/` | Three.js 지형·조명·텍스처·그래픽 품질 |
+| `src/ui/` | 시작 화면, 캐릭터 만들기, HUD, 지도, 가방, 대화 창 |
+| `public/` | 모델, 지형 데이터, 오디오, 텍스처 |
 
-Add `?q=low`, `medium`, `high` or `ultra` to the address to override the graphics quality. After pulling new code, run
-`npm run build` so that `Play.bat` uses it.
+## 원작 및 라이선스
 
-## Controls
-
-| Input | Action |
-|---|---|
-| `W A S D` / arrow keys | move (relative to the camera); `Q`/`E` also strafe |
-| hold **Right mouse** + drag | rotate the camera and turn your character |
-| hold **Left mouse** + drag | rotate the camera only |
-| both mouse buttons | run forward |
-| mouse wheel | zoom |
-| `Space` | jump |
-| hold `Shift` | walk |
-| **Left click** | select a target, talk to an NPC, loot a corpse or use a quest object |
-| **Right click** | the same, and attack |
-| `Tab` / `Shift+Tab` | cycle hostile targets |
-| `1`-`5` | abilities |
-| `6` / `7` | potion / food and drink |
-| `R` | toggle auto-attack on the current target |
-| `F` | interact with the nearest NPC, corpse or quest object; again to take all loot |
-| `B` / `C` / `L` / `M` | bags / character / quest log / world map |
-| `F5` | quick save |
-| `Esc` | close the windows, clear the target, or open the pause menu |
-
-## Getting started
-
-1. **New Game**: pick Orc or Troll, a class, a look and a name.
-2. Orcs start in **Ashfang Hollow** (south-west canyon). Talk to **Chieftain Ghorvash** (golden `!`).
-   Trolls start on the **Saltroot Isles** (south-east islands). Talk to **Elder Wazuko**.
-3. After the starting chain (about level 3) you are sent to **Redtusk Post**, the crossroads town. There you'll find:
-   - **Overseer Kazreth**, the main story giver
-   - class trainers for new abilities and ranks: **Warmaster Koltrak** (Warrior), **Huntmaster Sika** (Hunter) and
-     **Seer Makuna** (Shaman)
-   - vendors: **Quartermaster Hesk** (arms, armor, potions) and **Mama Oshra** (inn: food, drink, potions)
-4. The story then takes you east to the burned caravan, north-east to **Brineclaw Shore**, north-west up
-   **Scorchspine Ridge** into the **Hollowfang Mine** to face Grakk, and finally north to the **Ironmaw Gate**.
-
-Tips: eat and drink out of combat (`7`), keep a couple of potions for bosses (`6`), and step out of glowing ground circles,
-which mark incoming boss attacks. Grey-named enemies give no XP.
-
-## Saving
-
-- The game saves by itself every 90 seconds, when you return to the main menu and when you close the page. `F5` or
-  **Esc → Save Game** saves right away.
-- **Continue** on the main menu loads the most recent save; **Load Game** lists all of them.
-- Saves and settings are kept in your browser's storage for `localhost:5180`. Clearing that site's data deletes them, and
-  another browser won't see them. Saves from the original game can't be imported.
-
-## Editing the game data
-
-All balance and content data is plain JSON in `data/`, in the same format as the original game:
-
-| File | Contents |
-|---|---|
-| `classes.json` | base stats, how stats convert to health/mana/attack power/crit/spell power, ability list, starting gear |
-| `levels.json` | XP table, kill XP formula, **level-up stat gains per class**, difficulty colours |
-| `abilities.json` | every ability: cost, cooldown, range, cast time, unlock level, ranks and trainer prices |
-| `enemies.json` | enemy types (level-1 stats), per-level scaling, abilities and loot tables |
-| `items.json` | all items: slot, rarity, level, stats, weapon damage and speed, prices, vendor/drop flags |
-| `npcs.json` | NPC names, positions, looks, greetings, vendor stock and trainer class |
-| `quests.json` | quests (text, objectives, rewards, prerequisites) and clickable quest objects |
-| `zones.json` | regions, landmarks, terrain features, building layouts and enemy spawn tables |
-
-`npm run dev` picks up changes when the page reloads. For `Play.bat`, run `npm run build` after editing. Enemy stats scale as
-`hp * (1 + hp_growth * (level - 1))` (and similarly for damage and armor), so you balance level 1 and the growth factors.
-If you change terrain features in `zones.json`, also run `npm run assets:terrain`.
-
-## Rebuilding the art
-
-The finished assets are in `public/`, so you only need this to change them.
-
-| Command | What it does |
-|---|---|
-| `npm run assets:sculpt` | sculpt the characters and creatures (`public/models/chars.bin`) |
-| `npm run assets:terrain` | bake the terrain |
-| `node tools/bake-mine.ts` | bake the Hollowfang Mine |
-| `npm run assets:fetch`, then `npm run assets:pack` | download the Poly Haven sources (about 400 MB) and pack textures and models |
-
-## Testing
-
-`tools/tests/` contains scripted play-throughs that drive the real game in Chrome, run checks and save screenshots to
-`shots/`. They need Chrome in its default Windows location and `npm run dev` running in another window.
-
-| Test | Covers |
-|---|---|
-| `quests <race> <class>` | the whole quest line to victory, then save and load (uses teleports and instant kills) |
-| `combat [class]` | every ability of each class on real enemies, loot |
-| `mine` | the walk through Hollowfang, Grakk's two phases, death and release |
-| `input` | real keyboard and mouse: movement, camera, a fair fight, loot, vendor, trainer, swimming, pause, continue |
-| `ui` | menus, character creation, dialogue, bags, character sheet, quest log, map, frame rate |
-| `regions`, `look` | screenshots of the regions and the character classes |
-
-Example: `node tools/play.mjs tools/tests/quests.mjs orc warrior`
-
-The images above come from `tools/media/screenshots.mjs` and `tools/media/record.mjs`. In the video a scripted player plays in
-real time. It skips ahead between chapters, it is kept alive in the later fights, and the boss fight is shortened.
-
-## Project structure
-
-```
-index.html, src/main.ts   entry point and frame loop
-src/engine/        world.ts (loading, scattering, grass), terrain.ts, sky.ts (day/night), materials.ts, fx.ts (particles, lights),
-                   post.ts (post-processing, quality levels), collision.ts
-src/art/           chars.ts and anim.ts (characters and animation), build.ts and structures.ts (buildings and props)
-src/game/          game.ts (loop, camera, input, saves), player.ts, enemy.ts (AI, bosses), unit.ts (movement, auras),
-                   allies.ts (NPCs, quests, escort, pet, totem), mine.ts and mine-shape.ts (dungeon), vfx.ts, audio.ts, data.ts
-src/ui/            ui.ts (HUD, windows, menus, maps), icons.ts (3D item icons and portraits), style.css
-src/dev.ts         test hooks, loaded only with ?dev in the address
-data/              editable JSON content
-public/            packed textures, models, baked world and sounds
-tools/             asset pipeline, tests and media scripts
-serve.mjs          small local web server used by Play.bat
-```
-
-## Performance notes
-
-- Characters are sculpted and the terrain is baked ahead of time, so nothing heavy is generated at start-up.
-- Scanned models have lower-detail versions for distance, and enemies far from you are hidden and don't run AI.
-- On the development machine (RTX 5070 Ti) the game runs at about 160 FPS at 1600x900. It hasn't been tested on slower
-  hardware. If your frame rate is low, lower **Settings → Graphics quality**.
-
-## Troubleshooting
-
-- **"Ember Wastes needs WebGL 2", or a very low frame rate**: turn on hardware acceleration in your browser and update your
-  graphics driver.
-- **`Play.bat` says Node.js is needed**: install it from [nodejs.org](https://nodejs.org), then open the file again.
-- **No sound**: click once in the page (browsers block sound until then) and check the volume sliders in Settings.
-- **A quest NPC is missing its `!`**: check the level and prerequisites in the quest log. Some quests need earlier quests
-  first.
-
-## Credits and license
-
-Textures and scanned rocks, plants and props come from [Poly Haven](https://polyhaven.com) (CC0). Characters, creatures,
-buildings, terrain, icons and sounds are generated by code. Fonts: Cinzel and Alegreya Sans (SIL Open Font License). Built with
-three.js, postprocessing, n8ao and Vite. All names, characters, places and quests are original.
-
-The code is licensed under the [Apache License 2.0](LICENSE).
+- 원작: [aoancea / Ember Wastes 2](https://github.com/aoancea/ember-wastes-v2). 원작자 표기와 [Apache License 2.0](LICENSE)을 유지합니다.
+- 사진 스캔 모델과 텍스처: [Poly Haven](https://polyhaven.com), CC0. 캐릭터·지형·구조물·소리 등 원작의 생성 에셋을 사용합니다.
+- 글꼴: 원작의 Cinzel·Alegreya Sans와 한국어판의 [Noto Sans KR](src/ui/OFL-Noto-Sans-KR.txt), SIL Open Font License.
+- 주요 라이브러리: Three.js, postprocessing, n8ao, Vite. 한국어판에서 데이터 표시 문구, UI, 터치 조작과 낮음 그래픽 설정을 수정했습니다.

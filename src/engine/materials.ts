@@ -52,15 +52,15 @@ export function patch<T extends THREE.Material>(m: T, hook?: Hook, key = '', add
   return m;
 }
 
-export async function loadTextureArrays(renderer: THREE.WebGLRenderer, onProgress: (f: number) => void) {
-  const S = 1024; let done = 0;
+export async function loadTextureArrays(renderer: THREE.WebGLRenderer, onProgress: (f: number) => void, S = 1024) { let done = 0;
   const one = async (suffix: string, srgb: boolean) => {
     const data = new Uint8Array(S * S * 4 * NL);
-    await Promise.all(Array.from({ length: NL }, async (_, i) => {
+    for (let first = 0; first < NL; first += 4) await Promise.all(Array.from({ length: Math.min(4, NL - first) }, async (_, offset) => {
+      const i = first + offset;
       const blob = await (await fetch(`./tex/${String(i).padStart(2, '0')}_${suffix}.webp`)).blob();
       const bmp = await createImageBitmap(blob, { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
       const cv = new OffscreenCanvas(S, S), cx = cv.getContext('2d', { willReadFrequently: true })!;
-      cx.drawImage(bmp, 0, 0); data.set(cx.getImageData(0, 0, S, S).data, i * S * S * 4); bmp.close(); onProgress(++done / (NL * 2));
+      cx.drawImage(bmp, 0, 0, S, S); data.set(cx.getImageData(0, 0, S, S).data, i * S * S * 4); bmp.close(); onProgress(++done / (NL * 2));
     }));
     const t = new THREE.DataArrayTexture(data, S, S, NL);
     t.format = THREE.RGBAFormat; t.type = THREE.UnsignedByteType; t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace;

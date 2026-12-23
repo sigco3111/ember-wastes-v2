@@ -4,7 +4,7 @@ export type Ev = Record<string, any>;
 class Bus { private m = new Map<string, ((e: any) => void)[]>(); on(n: string, f: (e: any) => void) { (this.m.get(n) ?? this.m.set(n, []).get(n)!).push(f); } emit(n: string, e: Ev = {}) { this.m.get(n)?.forEach(f => f(e)); } }
 export const ev = new Bus();
 export const msg = (text: string, color = '#ff6a55') => ev.emit('message', { text, color }), chat = (text: string, color = '#e8d9b8') => ev.emit('chat', { text, color }), snd = (name: string, at?: { x: number; z: number }, v = 1) => ev.emit('sound', { name, at, v });
-export const GOLD = '#ffd45a', RED = '#ff6a55', EQUIP = ['weapon', 'head', 'chest', 'legs', 'boots'], SLOT: Record<string, string> = { weapon: 'Weapon', head: 'Head', chest: 'Chest', legs: 'Legs', boots: 'Feet' }, STAT: Record<string, string> = { armor: 'Armor', strength: 'Strength', agility: 'Agility', intellect: 'Intellect', stamina: 'Stamina', spell_power: 'Spell Power', attack_power: 'Attack Power' };
+export const GOLD = '#ffd45a', RED = '#ff6a55', EQUIP = ['weapon', 'head', 'chest', 'legs', 'boots'], SLOT: Record<string, string> = { weapon: '무기', head: '머리', chest: '가슴', legs: '다리', boots: '발' }, STAT: Record<string, string> = { armor: '방어도', strength: '힘', agility: '민첩', intellect: '지능', stamina: '체력', spell_power: '주문력', attack_power: '공격력' };
 export const RARITY: Record<string, string> = { poor: '#9d9d9d', common: '#f3ead8', uncommon: '#4be04b', rare: '#4a9dff' };
 export const sellPrice = (id: string) => { const i = items[id], p = i.price ?? 0; return p <= 0 ? 0 : i.slot === 'junk' ? p : Math.max(1, Math.floor(p / 4)); }, dps = (i: any) => i.damage ? (i.damage[0] + i.damage[1]) / 2 / (i.speed ?? 2) : 0;
 // ---- formulas

@@ -1,6 +1,6 @@
 {
   "brutal_strike": {
-    "name": "Savage Chop",
+    "name": "난폭한 베기",
     "class": "warrior",
     "level": 1,
     "type": "weapon_strike",
@@ -16,7 +16,7 @@
     "cooldown": 3.0,
     "range": "melee",
     "cast_time": 0,
-    "description": "A savage blow that deals weapon damage plus {bonus}.",
+    "description": "무기 피해에 {bonus}의 추가 피해를 더해 내리칩니다.",
     "ranks": [
       {
         "rank": 1,
@@ -39,7 +39,7 @@
     ]
   },
   "tusk_rush": {
-    "name": "Tusk Rush",
+    "name": "엄니 돌진",
     "class": "warrior",
     "level": 2,
     "type": "charge",
@@ -57,7 +57,7 @@
     "min_range": 7,
     "cast_time": 0,
     "usable_in_combat": false,
-    "description": "Rush at an enemy 7-25 yards away, stunning it for {stun} sec and generating {rage_gain} rage. Only usable out of combat.",
+    "description": "7~25야드 떨어진 적에게 돌진해 {stun}초간 기절시키고 분노 {rage_gain}을 얻습니다. 전투 중에는 쓸 수 없습니다.",
     "ranks": [
       {
         "rank": 1,
@@ -83,7 +83,7 @@
     ]
   },
   "rending_gash": {
-    "name": "Rending Gash",
+    "name": "찢긴 상처",
     "class": "warrior",
     "level": 4,
     "type": "bleed",
@@ -99,7 +99,7 @@
     "cooldown": 8,
     "range": "melee",
     "cast_time": 0,
-    "description": "Tear open a wound that bleeds for {total} damage over {duration} sec.",
+    "description": "상처를 내어 {duration}초 동안 총 {total}의 출혈 피해를 줍니다.",
     "ranks": [
       {
         "rank": 1,
@@ -118,7 +118,7 @@
     ]
   },
   "quake_stomp": {
-    "name": "Quake Stomp",
+    "name": "진동 발구르기",
     "class": "warrior",
     "level": 6,
     "type": "stomp",
@@ -135,7 +135,7 @@
     "range": 0,
     "radius": 8,
     "cast_time": 0,
-    "description": "Slam the ground, dealing {min}-{max} damage to all enemies within 8 yards and slowing them by {slow_pct}% for {slow_time} sec.",
+    "description": "땅을 내리쳐 8야드 안의 모든 적에게 {min}~{max}의 피해를 주고 {slow_time}초간 이동 속도를 {slow_pct}% 낮춥니다.",
     "ranks": [
       {
         "rank": 1,
@@ -158,7 +158,7 @@
     ]
   },
   "undying_roar": {
-    "name": "Undying Roar",
+    "name": "불굴의 포효",
     "class": "warrior",
     "level": 8,
     "type": "self_buff_heal",
@@ -175,7 +175,7 @@
     "range": 0,
     "cast_time": 0,
     "off_gcd": true,
-    "description": "Roar defiantly: heal {heal_pct}% of maximum health and take {dr_pct}% less damage for {duration} sec.",
+    "description": "포효하여 최대 생명력의 {heal_pct}%를 회복하고 {duration}초 동안 받는 피해를 {dr_pct}% 줄입니다.",
     "ranks": [
       {
         "rank": 1,
@@ -196,7 +196,7 @@
     ]
   },
   "piercing_shot": {
-    "name": "Splinter Shot",
+    "name": "파쇄 사격",
     "class": "hunter",
     "level": 1,
     "type": "ranged_shot",
@@ -212,7 +212,7 @@
     "cooldown": 5,
     "range": 32,
     "cast_time": 0,
-    "description": "A powerful shot dealing weapon damage plus {bonus}.",
+    "description": "무기 피해에 {bonus}의 추가 피해를 더한 강력한 화살을 쏩니다.",
     "ranks": [
       {
         "rank": 1,
@@ -235,7 +235,7 @@
     ]
   },
   "venom_arrow": {
-    "name": "Venom Arrow",
+    "name": "독화살",
     "class": "hunter",
     "level": 2,
     "type": "dot_shot",
@@ -251,7 +251,7 @@
     "cooldown": 9,
     "range": 32,
     "cast_time": 0,
-    "description": "Poison the target for {total} nature damage over {duration} sec.",
+    "description": "대상을 중독시켜 {duration}초 동안 총 {total}의 자연 피해를 줍니다.",
     "ranks": [
       {
         "rank": 1,
@@ -277,7 +277,7 @@
     ]
   },
   "crippling_shot": {
-    "name": "Tangleshot",
+    "name": "속박 화살",
     "class": "hunter",
     "level": 4,
     "type": "slow_shot",
@@ -293,7 +293,7 @@
     "cooldown": 12,
     "range": 32,
     "cast_time": 0,
-    "description": "Shoot for {bonus} damage and slow the target by {slow_pct}% for {slow_time} sec.",
+    "description": "대상에게 {bonus}의 피해를 주고 {slow_time}초 동안 이동 속도를 {slow_pct}% 낮춥니다.",
     "ranks": [
       {
         "rank": 1,
@@ -314,7 +314,7 @@
     ]
   },
   "arrow_storm": {
-    "name": "Arrow Storm",
+    "name": "화살 폭풍",
     "class": "hunter",
     "level": 6,
     "type": "ground_barrage",
@@ -331,7 +331,7 @@
     "range": 32,
     "radius": 7,
     "cast_time": 0,
-    "description": "Rain arrows around the target: 3 volleys of {min}-{max} damage to enemies within 7 yards.",
+    "description": "대상 주위에 화살을 세 차례 퍼부어 7야드 내 적에게 매번 {min}~{max}의 피해를 줍니다.",
     "ranks": [
       {
         "rank": 1,
@@ -352,7 +352,7 @@
     ]
   },
   "call_of_the_wild": {
-    "name": "Spirit Hyena",
+    "name": "영혼 하이에나",
     "class": "hunter",
     "level": 8,
     "type": "summon",
@@ -368,7 +368,7 @@
     "cooldown": 75,
     "range": 0,
     "cast_time": 0,
-    "description": "Summon a hyena companion that fights your target for {duration} sec, biting for {min}-{max}.",
+    "description": "하이에나를 불러 {duration}초 동안 함께 싸우게 합니다. 한 번 물 때 {min}~{max}의 피해를 줍니다.",
     "ranks": [
       {
         "rank": 1,
@@ -389,7 +389,7 @@
     ]
   },
   "lightning_lash": {
-    "name": "Lightning Lash",
+    "name": "번개 채찍",
     "class": "shaman",
     "level": 1,
     "type": "spell_bolt",
@@ -406,7 +406,7 @@
     "range": 30,
     "cast_time": 1.8,
     "school": "nature",
-    "description": "Hurl a bolt of lightning for {min}-{max} nature damage.",
+    "description": "번개를 던져 {min}~{max}의 자연 피해를 줍니다.",
     "ranks": [
       {
         "rank": 1,
@@ -435,7 +435,7 @@
     ]
   },
   "searing_brand": {
-    "name": "Searing Brand",
+    "name": "불타는 낙인",
     "class": "shaman",
     "level": 2,
     "type": "spell_dot",
@@ -452,7 +452,7 @@
     "range": 25,
     "cast_time": 0,
     "school": "fire",
-    "description": "Brand the target with fire for {hit} damage and {total} more over {duration} sec.",
+    "description": "불의 낙인으로 즉시 {hit}의 피해를 주고 {duration}초 동안 {total}의 추가 피해를 줍니다.",
     "ranks": [
       {
         "rank": 1,
@@ -484,7 +484,7 @@
     ]
   },
   "tidal_mend": {
-    "name": "Tidal Mend",
+    "name": "밀물의 치유",
     "class": "shaman",
     "level": 4,
     "type": "heal",
@@ -501,7 +501,7 @@
     "range": 0,
     "cast_time": 2.2,
     "school": "nature",
-    "description": "Call on the tides to heal yourself for {min}-{max}.",
+    "description": "밀물을 불러 생명력을 {min}~{max} 회복합니다.",
     "ranks": [
       {
         "rank": 1,
@@ -522,7 +522,7 @@
     ]
   },
   "ember_totem": {
-    "name": "Ember Totem",
+    "name": "잿불 토템",
     "class": "shaman",
     "level": 6,
     "type": "totem",
@@ -539,7 +539,7 @@
     "range": 0,
     "cast_time": 0,
     "school": "fire",
-    "description": "Plant a totem that spits fire at enemies within 20 yards every 2 sec for {duration} sec, dealing {min}-{max}.",
+    "description": "토템을 세웁니다. 토템은 {duration}초 동안 2초마다 20야드 내 적에게 불을 뿜어 {min}~{max}의 피해를 줍니다.",
     "ranks": [
       {
         "rank": 1,
@@ -562,7 +562,7 @@
     ]
   },
   "chain_spark": {
-    "name": "Chain Spark",
+    "name": "연쇄 번개",
     "class": "shaman",
     "level": 8,
     "type": "chain",
@@ -579,7 +579,7 @@
     "range": 30,
     "cast_time": 1.6,
     "school": "nature",
-    "description": "Lightning that strikes the target for {min}-{max} and leaps to {jumps} more enemies.",
+    "description": "대상에게 {min}~{max}의 피해를 주는 번개가 추가로 적 {jumps}명에게 튑니다.",
     "ranks": [
       {
         "rank": 1,

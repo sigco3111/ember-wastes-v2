@@ -1,7 +1,7 @@
 {
   "warrior": {
-    "name": "Warrior",
-    "description": "A front-line brawler who builds rage by hitting and being hit.",
+    "name": "전사",
+    "description": "최전선에서 공격을 주고받으며 분노를 쌓습니다.",
     "resource": "rage",
     "base_stats": {
       "strength": 24,
@@ -53,8 +53,8 @@
     "damage_reduction": 0.08
   },
   "hunter": {
-    "name": "Hunter",
-    "description": "A ranged marksman who shoots from afar and calls a hyena to fight at their side.",
+    "name": "사냥꾼",
+    "description": "멀리서 활을 쏘고 하이에나를 불러 함께 싸웁니다.",
     "resource": "mana",
     "base_stats": {
       "strength": 17,
@@ -111,8 +111,8 @@
     "damage_reduction": 0.0
   },
   "shaman": {
-    "name": "Shaman",
-    "description": "A spirit-caller who hurls lightning and fire, and mends wounds with the tides.",
+    "name": "주술사",
+    "description": "정령을 불러 번개와 불을 던지고 밀물의 힘으로 상처를 치유합니다.",
     "resource": "mana",
     "base_stats": {
       "strength": 18,

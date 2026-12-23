@@ -1,9 +1,9 @@
 {
- "zone_name": "Ember Wastes",
+ "zone_name": "잿불 황무지",
  "regions": [
   {
    "id": "cinder_flats",
-   "name": "Cinder Flats",
+   "name": "잿더미 평원",
    "center": [
     0,
     -30
@@ -18,11 +18,11 @@
     40,
     -20
    ],
-   "description": "Open red-sand plains between the canyons and the sea."
+   "description": "협곡과 바다 사이에 펼쳐진 붉은 모래 평원입니다."
   },
   {
    "id": "ashfang_hollow",
-   "name": "Ashfang Hollow",
+   "name": "잿빛송곳니 골짜기",
    "center": [
     -175,
     -255
@@ -37,11 +37,11 @@
     -175,
     -255
    ],
-   "description": "A walled canyon where young orcs of the clans are tested."
+   "description": "젊은 오크들이 시험을 받는, 성벽으로 둘러싸인 협곡입니다."
   },
   {
    "id": "saltroot_isles",
-   "name": "Saltroot Isles",
+   "name": "소금뿌리 제도",
    "center": [
     238,
     -262
@@ -56,11 +56,11 @@
     240,
     -240
    ],
-   "description": "Tidal islands settled by the sea-faring troll tribe."
+   "description": "바다를 건너온 트롤 부족이 정착한 섬들입니다."
   },
   {
    "id": "redtusk_post",
-   "name": "Redtusk Post",
+   "name": "붉은엄니 초소",
    "center": [
     -10,
     -80
@@ -75,11 +75,11 @@
     -10,
     -80
    ],
-   "description": "Crossroads outpost of the clans: trade, rest and orders."
+   "description": "부족들이 교역하고 쉬며 명령을 주고받는 길목의 초소입니다."
   },
   {
    "id": "scorchspine_ridge",
-   "name": "Scorchspine Ridge",
+   "name": "불등성이 능선",
    "center": [
     -165,
     185
@@ -94,11 +94,11 @@
     -160,
     205
    ],
-   "description": "A blackened mountain pass stalked by dangerous beasts."
+   "description": "위험한 짐승들이 출몰하는 검게 탄 고갯길입니다."
   },
   {
    "id": "brineclaw_shore",
-   "name": "Brineclaw Shore",
+   "name": "소금발톱 해안",
    "center": [
     168,
     128
@@ -113,11 +113,11 @@
     175,
     110
    ],
-   "description": "Crab-infested beaches hiding a smuggler camp."
+   "description": "게들이 우글거리는 해변에 밀수꾼 야영지가 숨어 있습니다."
   },
   {
    "id": "hollowfang_mine",
-   "name": "Hollowfang Mine",
+   "name": "동굴송곳니 광산",
    "center": [
     -236,
     228
@@ -132,11 +132,11 @@
     -236,
     240
    ],
-   "description": "An old mine, now a warren of tunnel goblins."
+   "description": "이제는 굴 고블린이 소굴로 삼은 오래된 광산입니다."
   },
   {
    "id": "ironmaw_gate",
-   "name": "Ironmaw Gate",
+   "name": "철아귀 관문",
    "center": [
     0,
     318
@@ -151,13 +151,13 @@
     0,
     300
    ],
-   "description": "The great northern fortress gate, seized by the rogue warlord."
+   "description": "반역한 군주가 장악한 북쪽 대요새의 관문입니다."
   }
  ],
  "landmarks": [
   {
    "id": "burned_caravan",
-   "name": "Burned Caravan",
+   "name": "불탄 대상단",
    "pos": [
     84,
     -154
@@ -166,7 +166,7 @@
   },
   {
    "id": "scorch_watchtower",
-   "name": "Scorchspine Watchtower",
+   "name": "불등성이 감시탑",
    "pos": [
     -140,
     178
@@ -175,7 +175,7 @@
   },
   {
    "id": "brineclaw_camp",
-   "name": "Brineclaw Camp",
+   "name": "소금발톱 야영지",
    "pos": [
     160,
     142
@@ -184,7 +184,7 @@
   },
   {
    "id": "dryfang_riverbed",
-   "name": "Dryfang Riverbed",
+   "name": "마른송곳니 강바닥",
    "pos": [
     40,
     8
@@ -193,7 +193,7 @@
   },
   {
    "id": "sunscar_mesa",
-   "name": "Sunscar Mesa",
+   "name": "햇볕자국 대지",
    "pos": [
     95,
     55
@@ -202,7 +202,7 @@
   },
   {
    "id": "vultures_rest",
-   "name": "Vulture's Rest",
+   "name": "독수리 쉼터",
    "pos": [
     -140,
     -75
@@ -211,7 +211,7 @@
   },
   {
    "id": "mine_entrance",
-   "name": "Hollowfang Mine Entrance",
+   "name": "동굴송곳니 광산 입구",
    "pos": [
     -230,
     225
